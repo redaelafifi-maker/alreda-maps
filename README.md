@@ -2,7 +2,7 @@
 
 خريطة مصر كاملة جوّه التليفون، شغّالة **بدون إنترنت**.
 
-- داتا الخريطة (OpenStreetMap / Protomaps) متضمّنة في التطبيق: مصر كلها، زوم 0-13.
+- داتا الخريطة (OpenStreetMap / Protomaps) متضمّنة في التطبيق: مصر كلها، تفصيل لحد زوم 11.
 - موقعك بالـ GPS بدقة، دايرة الخطأ، وأقرب مكان معروف.
 - بحث عربي على 7,142 مكان (مدن، قرى، أحياء، مستشفيات، فنادق، معالم) + أزرار أقرب بنزينة/صيدلية/مستشفى/ATM.
 - عرض 3D (ميل منظور)، بوصلة، مقياس رسم، نسخ ومشاركة الإحداثيات.
@@ -27,7 +27,7 @@
 ## البناء
 
 المشروع مبني بدون Gradle: `aapt2` + `javac` + `d8` + `apksigner` (شوف `build.sh`).
-`assets/map.pmtiles` مقطوع من Protomaps بـ `pmtiles extract --bbox=24.5,21.8,37.1,31.9 --maxzoom=13`.
+`assets/map.pmtiles` مقطوع من Protomaps بـ `pmtiles extract --bbox=24.5,21.8,37.1,31.9 --maxzoom=11`.
 واجهة الخريطة MapLibre GL JS + pmtiles + RTL plugin، والـ GPS عبر LocationManager في `MainActivity`.
 
 ## الترخيص والبيانات
