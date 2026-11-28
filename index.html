@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرضا ماب — خريطة مصر بدون إنترنت</title>
+<meta name="theme-color" content="#0A0C11">
+<style>
+  :root{--bg:#0A0C11;--card:#11161F;--stroke:rgba(255,255,255,.09);--txt:#EDF2F8;--dim:#93A1B4;--acc:#2FD3A8}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#12202B,#0A0C11 60%);color:var(--txt);
+    font-family:system-ui,'Noto Sans Arabic','Segoe UI',Tahoma,sans-serif;line-height:1.7}
+  .wrap{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+  header{text-align:center;padding:30px 0 10px}
+  .logo{font-size:34px;font-weight:800;letter-spacing:.5px}
+  .logo span{color:var(--acc)}
+  .tag{margin-top:10px;color:var(--dim);font-size:16px}
+  .badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .badge{font-size:13px;color:#CBD6E4;border:1px solid var(--stroke);background:rgba(255,255,255,.04);
+    border-radius:999px;padding:6px 14px}
+  .cta{display:flex;gap:12px;justify-content:center;margin:28px 0 8px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:17px;padding:15px 34px;border-radius:16px;
+    background:linear-gradient(160deg,rgba(47,211,168,.28),rgba(47,211,168,.12));border:1px solid rgba(47,211,168,.5);color:#D9FBF1}
+  .btn.ghost{background:rgba(255,255,255,.05);border-color:var(--stroke);color:var(--txt);font-weight:600;font-size:15px;padding:15px 26px}
+  .meta{text-align:center;color:var(--dim);font-size:13px;margin-top:10px}
+  .shots{display:flex;gap:16px;overflow-x:auto;padding:28px 4px;scroll-snap-type:x mandatory}
+  .shots img{width:250px;flex:0 0 auto;border-radius:22px;border:1px solid var(--stroke);box-shadow:0 18px 50px rgba(0,0,0,.55);scroll-snap-align:center}
+  h2{font-size:22px;margin:44px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--stroke);border-radius:18px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  .limits{border-color:rgba(255,183,77,.3);background:rgba(58,40,10,.35)}
+  .limits h3{color:#FFD79A}
+  ol,ul{margin:8px 0 0;padding-inline-start:20px;color:var(--dim);font-size:14.5px}
+  li{margin:6px 0}
+  code{background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px;font-size:13px;direction:ltr;display:inline-block}
+  footer{text-align:center;color:#6F7C8D;font-size:12.5px;margin-top:50px;line-height:1.9}
+  a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">الرضا <span>ماب</span></div>
+    <div class="tag">خريطة مصر كاملة جوّه التليفون — شغّالة بدون إنترنت</div>
+    <div class="badges">
+      <div class="badge">أوفلاين 100%</div>
+      <div class="badge">GPS دقيق</div>
+      <div class="badge">عربي بالكامل</div>
+      <div class="badge">مجاني</div>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://github.com/redaelafifi-maker/alreda-maps/releases/latest/download/alredamaps-1.0.apk">نزّل التطبيق (APK)</a>
+      <a class="btn ghost" href="https://github.com/redaelafifi-maker/alreda-maps">الكود على GitHub</a>
+    </div>
+    <div class="meta">الإصدار 1.0 · أندرويد 8 وأحدث · حجم الملف 89 ميجا (فيه خريطة مصر كلها)</div>
+  </header>
+
+  <div class="shots">
+    <img src="shot-map.png" alt="الخريطة مع الموقع الحالي">
+    <img src="shot-3d.png" alt="عرض ثلاثي الأبعاد">
+    <img src="shot-search.png" alt="البحث">
+  </div>
+
+  <h2>إيه اللي بيعمله</h2>
+  <div class="grid">
+    <div class="card"><h3>خريطة من غير نت</h3><p>داتا خريطة مصر (شوارع وقرى وأحياء) متحمّلة جوّه التطبيق. مفيش سيرفر ولا حساب ولا إنترنت بعد التحميل.</p></div>
+    <div class="card"><h3>موقعك بالـ GPS</h3><p>نقطة زرقاء بدقة الموقع بالمتر، ودايرة بتوضّح مدى الخطأ، وسطر بيقولك أقرب مكان معروف ليك.</p></div>
+    <div class="card"><h3>بحث بالعربي</h3><p>اكتب اسم مدينة أو قرية أو حي ويطلعلك بالمسافة. وكمان أزرار سريعة: أقرب بنزينة، صيدلية، مستشفى، ATM.</p></div>
+    <div class="card"><h3>عرض 3D</h3><p>زرار 3D بيميّل الخريطة بمنظور ثلاثي الأبعاد، وزرار الشمال بيرجّع الاتجاه.</p></div>
+    <div class="card"><h3>إحداثياتك</h3><p>تضغط على أي نقطة تطلعلك إحداثياتها، وتقدر تنسخها أو تبعتها على واتساب.</p></div>
+    <div class="card"><h3>شكل مريح للعين</h3><p>تصميم غامق عربي بالكامل، أزرار كبيرة، ومقاسات مظبوطة على شاشة التليفون.</p></div>
+  </div>
+
+  <h2>الحدود — بصراحة</h2>
+  <div class="grid">
+    <div class="card limits"><h3>الـ 3D مش زي جوجل إيرث</h3><p>الميل بيدّي منظور ثلاثي الأبعاد، لكن مباني مجسّمة حقيقية محتاجة داتا ارتفاعات المباني ومصر مفيهاش داتا كفاية، ومفيش صور أقمار صناعية (حجمها عشرات الجيجا ومرخّصة).</p></div>
+    <div class="card limits"><h3>مفيش مسارات أو توجيه</h3><p>التطبيق بيوريك إنت فين والمكان فين، لكن مش بيحسبلك طريق. حساب الطريق أوفلاين محتاج جراف للطرق أكبر من الخريطة نفسها بمرات.</p></div>
+    <div class="card limits"><h3>الداتا من OpenStreetMap</h3><p>القرى والأحياء والشوارع الرئيسية موجودة، بس مش كل حاجة صغيرة متسمّاة. التحديث بييجي بنسخة جديدة من التطبيق.</p></div>
+  </div>
+
+  <h2>طريقة التثبيت</h2>
+  <ol>
+    <li>نزّل ملف الـ APK من اللينك فوق.</li>
+    <li>افتح الملف، ولو ظهر تحذير "تثبيت من مصدر غير معروف" اسمح به للتطبيق ده بس.</li>
+    <li>افتح "الرضا ماب" واسمح بإذن الموقع، وشغّل الـ GPS من التليفون.</li>
+  </ol>
+
+  <footer>
+    الخريطة: بيانات © OpenStreetMap contributors · تبويب وتقطيع Protomaps · محرك العرض MapLibre GL<br>
+    التطبيق مجاني وبدون إعلانات وبدون تتبّع، ومش بيبعت مكانك لأي مكان.
+  </footer>
+</div>
+</body>
+</html>
